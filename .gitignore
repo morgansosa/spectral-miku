@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Audio files (large binaries)
+*.mp3
+*.flac
+*.wav
+*.ogg
+*.m4a
+*.aac
+
+# Data and notebooks (personal/local)
+data/
+notebooks/
+
+# Original code (preserved on disk, refactored copy is in spectral_miku/)
+audio_analyzer/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Subtitle files
+*.srt
+
+# CSV analysis output
+*.csv
+
+# Generated images at root
+/images/spectrograms/
+
+# Claude Code
+.claude/
