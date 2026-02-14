@@ -16,7 +16,7 @@ Interactive spectral analysis toolkit for vocal analysis -- built for comparing 
 
 ```bash
 # Clone the repo
-git clone https://github.com/kioji/spectral-miku.git
+git clone https://github.com/morgansosa/spectral-miku.git
 cd spectral-miku
 
 # Install with all features (recommended)
